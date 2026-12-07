@@ -24,15 +24,19 @@ $ uv sync
 
 ## What to do next?
 
-Open the `main.py` file and start writing your code.
-
-Execute your code by typing the following command on your terminal:
+Start the local web app from the project root:
 
 ```bash
 $ uv run main.py
 ```
 
-You can create and include as many Python files (a.k.a. modules) as you want using `import` statements.
+Open the address printed in the terminal (`http://127.0.0.1:8000`, or the next available port) in your browser. To use the command-line interface, run:
+
+```bash
+$ uv run main.py --cli
+```
+
+Tasks are saved to and loaded from `todos.csv` in the directory where the application is started.
 
 ### Installing packages
 
